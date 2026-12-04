@@ -1,5 +1,5 @@
-import CinematicPortfolio from "@/components/portfolio/cinematic-portfolio";
+import HomePage from "@/components/home/home-page";
 
 export default function Home() {
-  return <CinematicPortfolio />;
+  return <HomePage />;
 }

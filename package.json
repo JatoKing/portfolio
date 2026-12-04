@@ -6,9 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "frames:upscale": "node scripts/upscale-frames.cjs",
-    "frames:verify": "node scripts/upscale-frames.cjs --verify-only"
+    "lint": "eslint"
   },
   "dependencies": {
     "@designcodeio/threeui": "^1.2.0",
